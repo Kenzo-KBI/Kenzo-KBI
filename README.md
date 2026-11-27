@@ -1,10 +1,15 @@
-# `> Kenzo-KBI`
-### Cybersecurity Engineering Student · DFIR · Malware Analysis · Reverse Engineering · SOC
+<div align="center">
 
-[![OS](https://img.shields.io/badge/OS-Kali%20Linux%20%7C%20Windows%2011-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41&labelColor=161b22)](https://github.com/Kenzo-KBI)
-[![Red](https://img.shields.io/badge/RED-Pentest%20%7C%20Malware%20%7C%20RE-0d1117?style=for-the-badge&logo=gnubash&logoColor=FF003C&labelColor=161b22)](https://github.com/Kenzo-KBI)
-[![Blue](https://img.shields.io/badge/BLUE-DFIR%20%7C%20Forensics%20%7C%20SOC-0d1117?style=for-the-badge&logo=wireshark&logoColor=00FF41&labelColor=161b22)](https://github.com/Kenzo-KBI)
-[![Code](https://img.shields.io/badge/CODE-Python%20%7C%20C%2B%2B%20%7C%20ASM-0d1117?style=for-the-badge&logo=python&logoColor=00FF41&labelColor=161b22)](https://github.com/Kenzo-KBI)
+<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=00FF41&center=true&vCenter=true&width=780&lines=root%40Kenzo-KBI%3A~%23+.%2Fboot_cyber_lab.sh;DFIR+%7C+Malware+Analysis+%7C+Reverse+Engineering;Red+%26+Blue+Team+%7C+SOC+Operations](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=700&color=00FF41&center=true&vCenter=true&width=780&lines=root%40Kenzo-KBI%3A~%23+.%2Fboot_cyber_lab.sh;DFIR+%7C+Malware+Analysis+%7C+Reverse+Engineering;Red+%26+Blue+Team+%7C+SOC+Operations)" alt="Kenzo-KBI Terminal" />
+
+<br/>
+
+[![OS](https://img.shields.io/badge/OS-KALI%20LINUX%20%7C%20WIN11-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41&labelColor=161b22)](https://github.com/Kenzo-KBI)
+[![RED](https://img.shields.io/badge/RED-PENTEST%20%7C%20MALWARE%20%7C%20RE-0d1117?style=for-the-badge&logo=gnubash&logoColor=FF003C&labelColor=161b22)](https://github.com/Kenzo-KBI)
+[![BLUE](https://img.shields.io/badge/BLUE-DFIR%20%7C%20FORENSICS%20%7C%20SOC-0d1117?style=for-the-badge&logo=wireshark&logoColor=00FF41&labelColor=161b22)](https://github.com/Kenzo-KBI)
+[![CODE](https://img.shields.io/badge/CODE-PYTHON%20%7C%20C%2B%2B%20%7C%20ASM-0d1117?style=for-the-badge&logo=python&logoColor=00FF41&labelColor=161b22)](https://github.com/Kenzo-KBI)
+
+</div>
 
 ---
 
@@ -29,9 +34,4 @@
           │
           ▼
 [SOC & Threat Mapping]      ──► MITRE ATT&CK · Event Viewer · Regedit · Incident Reports
-Domain	Tools & Frameworks
-DFIR & Forensics	Volatility, Volatility 3, Velociraptor, FTK Imager, Autopsy, SleuthKit, OSForensics, R-Studio, NirSoft, Regedit, Event Viewer
-Reverse Engineering & Malware	IDA Pro, Ghidra, x32dbg, x64dbg, Jadx-gui, Malware Deobfuscation
-Offensive & Recon	Nmap, Burp Suite, Feroxbuster, WPScan, Hydra, John the Ripper, fcrackzip, SearchSploit, Exploit-DB, Metasploit, Havoc C2
-Network, SOC & Defense	Wireshark, pfSense, Cisco Packet Tracer, SOC Analysis, MITRE ATT&CK, VeraCrypt
-Languages & Infra	Python, C++, x86-64 Assembly, Bash, Zsh, Git, Docker, VirtualBox 
+DomainTools & Frameworks🟢 DFIR & ForensicsVolatility, Volatility 3, Velociraptor, FTK Imager, Autopsy, SleuthKit, OSForensics, R-Studio, NirSoft, Regedit, Event Viewer🔴 Reverse & MalwareIDA Pro, Ghidra, x32dbg, x64dbg, Jadx-gui, Malware Deobfuscation🔴 Offensive & ReconNmap, Burp Suite, Feroxbuster, WPScan, Hydra, John the Ripper, fcrackzip, SearchSploit, Exploit-DB, Metasploit, Havoc C2🟢 Network, SOC & DefenseWireshark, pfSense, Cisco Packet Tracer, SOC Analysis, MITRE ATT&CK, VeraCrypt⚡ Languages & InfraPython, C++, x86-64 Assembly, Bash, Zsh, Git, Docker, VirtualBox[ status: ONLINE // lab: ACTIVE // next_target: AEGISTRACE ]
