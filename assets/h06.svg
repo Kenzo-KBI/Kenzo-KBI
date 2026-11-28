@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64"><defs><linearGradient id="u" x1="0" x2="1"><stop offset="0" stop-color="#ff2e4d"/><stop offset=".5" stop-color="#00ff9c"/><stop offset="1" stop-color="#2f81f7"/></linearGradient><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><style>text{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@keyframes fin{from{opacity:0}to{opacity:1}}.bl{animation:blink 1s steps(1) infinite}.pl{animation:pulse 2s ease-in-out infinite}@keyframes hs{from{transform:translateX(-200px)}to{transform:translateX(1000px)}}</style>
+<rect width="1000" height="64" rx="10" fill="#0a0e14" stroke="#1f2a37" stroke-width="2"/>
+<rect x="0" y="0" width="8" height="64" rx="4" fill="#00ff9c" class="pl"/>
+<text x="34" y="40" font-size="22" font-weight="700" fill="#00ff9c">[ 06 ]</text>
+<text x="120" y="41" font-size="25" font-weight="800" fill="#f0f6fc" letter-spacing="3">TRAINING GROUNDS</text>
+<text x="972" y="39" font-size="13" fill="#6e7681" text-anchor="end" letter-spacing="2">// platforms</text>
+<rect x="14" y="56" width="972" height="2" fill="url(#u)" opacity=".85"/>
+<rect x="0" y="55" width="200" height="4" fill="url(#hl)" style="animation:hs 3.5s linear infinite"/>
+</svg>

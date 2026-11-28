@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b0a0a,50:0b0f14,100:0a2a4a&height=230&section=header&text=KENZO-KBI&fontSize=78&fontColor=00ff9c&fontAlignY=38&desc=CYBERSECURITY%20ENGINEER%20%2F%2F%20RED%20x%20BLUE&descSize=20&descColor=e6edf3&descAlignY=60&animation=fadeIn" width="100%" alt="KENZO-KBI banner"/>
-
-<a href="https://github.com/Kenzo-KBI">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=00FF9C&background=0B0F1400&center=true&vCenter=true&width=820&height=60&lines=%24+whoami+%3E+kenzo-kbi+%2F%2F+cybersecurity+engineer;%24+cat+%2Fetc%2Fmission+%3E+break+it.+understand+it.+defend+it.;%5B+RED+%5D+pentest+.+malware+deobfuscation+.+reverse+engineering;%5B+BLUE+%5D+dfir+.+memory+forensics+.+soc+incident+response;%5B+OK+%5D+access+granted.+welcome+to+the+lab." alt="terminal typing"/>
-</a>
+<img src="assets/banner.svg" width="100%" alt="KENZO-KBI - Cybersecurity Engineer - Red x Blue"/>
 
 <br/>
 
@@ -14,23 +10,23 @@
 
 <img src="https://komarev.com/ghpvc/?username=Kenzo-KBI&label=SYSTEM+ACCESSES&color=00ff9c&style=for-the-badge&labelColor=05070a" alt="visitors"/>
 
+<br/><br/>
+
+<img src="assets/dossier.svg" width="100%" alt="Operator dossier"/>
+
+<br/><br/>
+
+<img src="assets/terminal.svg" width="100%" alt="Terminal"/>
+
 </div>
 
-```text
-    __ __ _______   _______   ____        __ __ ____  ____
-   / //_// ____/ | / /__  /  / __ \      / //_// __ )/  _/
-  / ,<  / __/ /  |/ /  / /  / / / /_____/ ,<  / __  |/ /
- / /| |/ /___/ /|  /  / /__/ /_/ /_____/ /| |/ /_/ // /
-/_/ |_/_____/_/ |_/  /____/\____/     /_/ |_/_____/___/
+<br/>
 
- [ OPERATOR PROFILE ]  ::  break it . understand it . defend it
-```
+<img src="assets/h01.svg" width="100%" alt="01 - The code I live by"/>
 
----
+> *"Every system I break in my lab is a system I can protect in the real world."*
 
-## `[ 01 ]` WHO IS BEHIND THE SCREEN
-
-> I don't just run tools. I take things apart, watch how they break, then learn how to catch the next one.
+Behind every breach there is a person: a student who lost their work, a small business that lost its customers, a family that lost its photos. I study attacks so I can be the one who sees them coming.
 
 ```diff
 + BLUE  >> I hunt in memory dumps, logs and artifacts, then turn what I find into incident reports.
@@ -38,42 +34,26 @@
 ! GOAL  >> Think like the attacker. Work like the defender.
 ```
 
-```yaml
-operator : Kenzo-KBI
-host_os  : Kali Linux + Windows 11 (dual-boot)   # Zsh / Bash
-lab_env  : VirtualBox . Docker . pfSense . Cisco Packet Tracer
-focus    :
-  - DFIR & Memory Forensics
-  - Malware Analysis
-  - Reverse Engineering
-  - SOC Operations
-  - Web Pentesting        # currently starting
+```text
+ THE OATH
+ ----------------------------------------------------------
+ I break only what I own, or what I am allowed to break.
+ I learn the attack so I can stop the next one.
+ I write everything down. A lesson not documented is lost.
+ I stay curious. I stay humble. I stay ethical.
+ ----------------------------------------------------------
 ```
+
+<br/>
+
+<img src="assets/h02.svg" width="100%" alt="02 - The loop I run"/>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,bash,powershell,windows,python,cpp,docker,git,github,vim,vscode,md&theme=dark" alt="skills"/>
-
+<img src="assets/killchain.svg" width="100%" alt="Kill chain loop: artifacts, RE lab, offensive, SOC"/>
 </div>
 
----
-
-## `[ 02 ]` THE KILL CHAIN I WORK ON
-
-```mermaid
-flowchart LR
-    A(["ARTIFACTS<br/>memory . logs . disk"]) ==> B(["RE LAB<br/>static + dynamic"])
-    B ==> C(["OFFENSIVE<br/>recon . exploit . C2"])
-    C ==> D(["SOC<br/>detect . map . report"])
-    D -. "lessons learned" .-> A
-
-    classDef blue fill:#0a1f3a,stroke:#2f81f7,color:#e6edf3,stroke-width:2px;
-    classDef red fill:#3a0a12,stroke:#ff2e4d,color:#e6edf3,stroke-width:2px;
-    class A,D blue;
-    class B,C red;
-```
-
-### Incident response loop
+<details>
+<summary><b>Incident response loop (click)</b></summary>
 
 ```mermaid
 flowchart LR
@@ -84,89 +64,31 @@ flowchart LR
     class A,B,C,D,E,F n;
 ```
 
----
+</details>
 
-## `[ 03 ]` ARSENAL
+<br/>
 
-<table>
-<tr>
-<th width="50%">🔴 RED // OFFENSE</th>
-<th width="50%">🔵 BLUE // DEFENSE</th>
-</tr>
-<tr>
-<td valign="top">
+<img src="assets/h03.svg" width="100%" alt="03 - Arsenal"/>
 
-| Phase | Weapon |
-|:--|:--|
-| Recon | `Nmap` |
-| Web | `Burp Suite` |
-| Exploit | `Metasploit` |
-| C2 | `Havoc` |
-| Creds | `Hydra` |
+<div align="center">
+<img src="assets/arsenal.svg" width="100%" alt="Arsenal: red team, blue team, reverse engineering lab, infrastructure"/>
 
-</td>
-<td valign="top">
+<br/>
 
-| Phase | Weapon |
-|:--|:--|
-| Memory | `Volatility 3` |
-| Endpoint | `Velociraptor` |
-| Disk | `FTK Imager` `Autopsy` `SleuthKit` |
-| Network | `Wireshark` |
-| Windows | `Event Viewer` `Regedit` |
+<img src="https://skillicons.dev/icons?i=linux,bash,powershell,windows,python,cpp,docker,git,github,vim,vscode,md&theme=dark" alt="skills"/>
+</div>
 
-</td>
-</tr>
-<tr>
-<th colspan="2">🧬 REVERSE ENGINEERING LAB</th>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<br/>
 
-`Ghidra` · `IDA Pro` · `x32dbg` · `x64dbg` · `Jadx-gui`
+<img src="assets/h04.svg" width="100%" alt="04 - Training pipeline"/>
 
-</td>
-</tr>
-<tr>
-<th colspan="2">🧪 LAB INFRA</th>
-</tr>
-<tr>
-<td colspan="2" align="center">
+<div align="center">
+<img src="assets/mission.svg" width="100%" alt="Training pipeline: Kali, networking, Windows + forensics, reverse engineering, malware, web pentesting"/>
+</div>
 
-`VirtualBox` · `Docker` · `pfSense` · `Cisco Packet Tracer` · `Kali + Windows 11 (dual-boot)`
+<br/>
 
-</td>
-</tr>
-</table>
-
----
-
-## `[ 04 ]` MISSION LOG
-
-```mermaid
-flowchart LR
-    A["Kali Linux"] --> B["Networking<br/>Cisco . Firewalls"] --> C["Windows Security<br/>+ Forensics"] --> D["Reverse<br/>Engineering"] --> E["Malware<br/>Virology"] --> F["Web<br/>Pentesting"]
-
-    classDef done fill:#0a3a22,stroke:#00ff9c,color:#e6edf3,stroke-width:2px;
-    classDef now fill:#3a2e0a,stroke:#f2cc60,color:#e6edf3,stroke-width:3px;
-    classDef next fill:#1a1f27,stroke:#6e7681,color:#8b949e,stroke-dasharray:5 5;
-    class A,B,C done;
-    class D now;
-    class E,F next;
-```
-
-```text
-[x] Kali Linux ........................ DONE
-[x] Networking / Cisco / Firewalls .... DONE
-[x] Windows security + Forensics ...... DONE
-[>] Reverse Engineering ............... IN PROGRESS
-[ ] Malware Analysis / Virology ....... QUEUED
-[ ] Web Pentesting .................... QUEUED
-```
-
----
-
-## `[ 05 ]` CLASSIFIED // FIELD NOTES
+<img src="assets/h05.svg" width="100%" alt="05 - Classified field notes"/>
 
 > Click a folder to declassify.
 
@@ -205,7 +127,7 @@ vol -f mem.raw windows.malfind
 vol -f mem.raw windows.filescan
 ```
 
-Flow: **profile the image → list processes → look for odd parents → check network → check injected memory → dump and analyze.**
+Flow: **profile the image, list processes, look for odd parents, check network, check injected memory, dump and analyze.**
 
 </details>
 
@@ -250,9 +172,9 @@ frame contains "password"
 
 </details>
 
----
+<br/>
 
-## `[ 06 ]` TRAINING GROUNDS
+<img src="assets/h06.svg" width="100%" alt="06 - Training grounds"/>
 
 <div align="center">
 
@@ -264,57 +186,47 @@ frame contains "password"
 
 </div>
 
----
+<br/>
 
-## `[ 07 ]` JOIN THE OPERATION
-
-Looking for people who like breaking things and fixing them:
-
-- 🏴 **CTF teammates**, let's play together
-- 🧬 **Malware / RE** study partners, sharing samples and writeups
-- 🛡️ **SOC / DFIR** learners, comparing playbooks and detections
-- 🤝 **Collaboration** on open-source security tools and lab notes
-
-```text
-> star this profile ........ show the signal
-> open an issue ............ pitch an idea
-> ping me .................. let's build something
-```
+<img src="assets/h07.svg" width="100%" alt="07 - Join the operation"/>
 
 <div align="center">
+<img src="assets/transmission.svg" width="100%" alt="Incoming transmission: open slots for CTF, RE, SOC and open-source collaboration"/>
+
+<br/><br/>
 
 [![Telegram](https://img.shields.io/badge/TELEGRAM-@your_username-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=05070a)](https://t.me/your_username)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070a)](https://linkedin.com/in/your-profile)
 [![Email](https://img.shields.io/badge/EMAIL-contact-ff2e4d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=05070a)](mailto:your@email.com)
 
+</div>
+
+<details>
+<summary><b>📊 Telemetry (GitHub stats)</b></summary>
+
 <br/>
+
+<div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Kenzo-KBI&show_icons=true&theme=github_dark&hide_border=true&bg_color=05070a&title_color=00ff9c&icon_color=ff2e4d&text_color=c9d1d9" height="165" alt="stats"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kenzo-KBI&layout=compact&theme=github_dark&hide_border=true&bg_color=05070a&title_color=00ff9c&text_color=c9d1d9" height="165" alt="top languages"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kenzo-KBI&theme=github-dark-blue&hide_border=true&background=05070a&ring=00ff9c&fire=ff2e4d&currStreakLabel=00ff9c" height="165" alt="streak"/>
-
-<br/><br/>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kenzo-KBI&bg_color=05070a&color=00ff9c&line=ff2e4d&point=ffffff&area=true&hide_border=true" width="95%" alt="activity graph"/>
+
+</div>
+
+</details>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=Kenzo-KBI&theme=onedark&no-frame=true&no-bg=true&row=1&column=7" alt="trophies"/>
-
-<br/><br/>
+<div align="center">
 
 <sub>All offensive work is performed only in isolated labs and authorized environments.</sub>
 
 <br/><br/>
 
-```text
- >> "Break it to understand it. Defend it to make it matter." <<
- root@kenzo-kbi:~# _
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a2a4a,50:3b0a0a,100:0b0f14&height=110&section=footer" width="100%" alt="footer"/>
+<img src="assets/footer.svg" width="100%" alt="Break it to understand it. Defend it to make it matter."/>
 
 </div>

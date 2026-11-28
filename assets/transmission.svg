@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290"><defs></defs><style>text{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@keyframes fin{from{opacity:0}to{opacity:1}}.bl{animation:blink 1s steps(1) infinite}.pl{animation:pulse 2s ease-in-out infinite}</style>
+<rect width="1000" height="290" rx="14" fill="#0a0e14" stroke="#ff2e4d" stroke-opacity=".6" stroke-width="2"/>
+<rect width="1000" height="5" rx="2" fill="#ff2e4d"/>
+<circle cx="40" cy="38" r="6" fill="#ff2e4d" class="bl"/>
+<text x="58" y="43" font-size="16" font-weight="800" fill="#ff2e4d" letter-spacing="4" class="pl">INCOMING TRANSMISSION</text>
+<text x="970" y="43" font-size="12" fill="#6e7681" text-anchor="end" letter-spacing="2">FROM: KENZO-KBI  //  TO: YOU</text>
+<line x1="30" y1="62" x2="970" y2="62" stroke="#1f2a37"/>
+<text x="40" y="100" font-size="20" font-weight="700" fill="#f0f6fc">Looking for people who like breaking things and fixing them.</text>
+<text x="40" y="122" font-size="12" fill="#6e7681" letter-spacing="2">OPEN SLOTS:</text>
+<g style="animation:fin .6s both 0.5s"><text x="40" y="142" font-size="16" fill="#ff2e4d" font-weight="700">[ CTF ]</text><text x="130" y="142" font-size="16" fill="#c9d1d9">teammates, let's play together</text></g><g style="animation:fin .6s both 1.0s"><text x="40" y="174" font-size="16" fill="#00e5ff" font-weight="700">[ RE ]</text><text x="130" y="174" font-size="16" fill="#c9d1d9">malware + reverse engineering study partners</text></g><g style="animation:fin .6s both 1.5s"><text x="40" y="206" font-size="16" fill="#2f81f7" font-weight="700">[ SOC ]</text><text x="130" y="206" font-size="16" fill="#c9d1d9">DFIR + SOC learners comparing playbooks</text></g><g style="animation:fin .6s both 2.0s"><text x="40" y="238" font-size="16" fill="#00ff9c" font-weight="700">[ OSS ]</text><text x="130" y="238" font-size="16" fill="#c9d1d9">open-source security tools + lab notes</text></g>
+<text x="40" y="274" font-size="14" fill="#00ff9c">&gt; reply below to join the operation</text>
+<rect x="378" y="260" width="9" height="16" fill="#00ff9c" class="bl"/>
+</svg>

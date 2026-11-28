@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff2e4d"/><stop offset=".5" stop-color="#00ff9c"/><stop offset="1" stop-color="#2f81f7"/></linearGradient><clipPath id="cp"><rect width="1000" height="200" rx="14"/></clipPath></defs><style>text{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Courier New',monospace}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}@keyframes fin{from{opacity:0}to{opacity:1}}.bl{animation:blink 1s steps(1) infinite}.pl{animation:pulse 2s ease-in-out infinite}@keyframes tk{to{transform:translateX(-1360px)}}@keyframes run{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}</style>
+<g clip-path="url(#cp)">
+<rect width="1000" height="200" fill="#0a0e14"/>
+<rect width="1000" height="44" fill="#0d131b"/>
+<g style="animation:tk 40s linear infinite">
+<text x="0" y="29" font-size="15" fill="#00ff9c" textLength="1360" lengthAdjust="spacing" xml:space="preserve">KENZO-KBI  //  DFIR  //  MALWARE ANALYSIS  //  REVERSE ENGINEERING  //  SOC  //  PENTEST  //  BREAK IT . UNDERSTAND IT . DEFEND IT  //  </text>
+<text x="1360" y="29" font-size="15" fill="#00ff9c" textLength="1360" lengthAdjust="spacing" xml:space="preserve">KENZO-KBI  //  DFIR  //  MALWARE ANALYSIS  //  REVERSE ENGINEERING  //  SOC  //  PENTEST  //  BREAK IT . UNDERSTAND IT . DEFEND IT  //  </text>
+</g>
+<path d="M0 82H300l12-7 10 12 14-26 16 40 14-32 10 13H1000" fill="none" stroke="#1f2a37" stroke-width="2"/>
+<path d="M0 82H300l12-7 10 12 14-26 16 40 14-32 10 13H1000" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="150 850" style="animation:run 3s linear infinite"/>
+<text x="500" y="132" font-size="19" fill="#f0f6fc" text-anchor="middle">Break it to understand it. Defend it to make it matter.</text>
+<text x="500" y="158" font-size="15" fill="#f2cc60" text-anchor="middle" letter-spacing="2">Buzaman. Tushunaman. Himoya qilaman.</text>
+<text x="500" y="184" font-size="13" fill="#6e7681" text-anchor="end">root@kenzo-kbi:~#</text>
+<rect x="508" y="171" width="9" height="15" fill="#00ff9c" class="bl"/>
+</g>
+<rect x="1" y="1" width="998" height="198" rx="14" fill="none" stroke="#1f2a37" stroke-width="2"/>
+</svg>
